@@ -1,3 +1,4 @@
+import crypto from "node:crypto";
 module.exports = ({ env }) => {
   if (env("NODE_ENV") === "production") {
     return {
@@ -10,6 +11,12 @@ module.exports = ({ env }) => {
           params: {
             Bucket: env("AWS_BUCKET"),
           },
+        },
+      },
+      "user-permissions": {
+        config: {
+          jwtSecret:
+            env("JWT_SECRET") || crypto.randomBytes(16).toString("base64"),
         },
       },
     };
