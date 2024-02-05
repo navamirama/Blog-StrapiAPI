@@ -1,4 +1,4 @@
-import crypto from "node:crypto";
+const crypto = require("crypto");
 module.exports = ({ env }) => {
   if (env("NODE_ENV") === "production") {
     return {
