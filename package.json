@@ -13,6 +13,8 @@
     "@strapi/plugin-cloud": "4.15.5",
     "@strapi/plugin-i18n": "4.15.5",
     "@strapi/plugin-users-permissions": "4.15.5",
+    "@strapi/provider-upload-aws-s3": "^4.24.5",
+    "@strapi/provider-upload-cloudinary": "^4.24.5",
     "@strapi/strapi": "4.15.5",
     "better-sqlite3": "8.6.0",
     "next-mdx-remote": "^4.4.1",
@@ -30,10 +32,9 @@
   "strapi": {
     "uuid": "df47a7c1-fe56-4f50-aa98-4104e773151e"
   },
- 
   "engines": {
     "npm": ">=8.0.0 <9.0.0",
     "node": ">=18.0.0 <20.5.0"
-},
+  },
   "license": "MIT"
 }

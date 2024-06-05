@@ -1,4 +1,20 @@
 module.exports = [
+  {
+    name: "strapi::cors",
+    config: {
+      enabled: true,
+      origin: ["http://localhost:1337"],
+      expose: ["WWW-Authenticate", "Server-Authorization"],
+      credentials: true,
+      methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS", "PATCH"],
+      headers: [
+        "Content-Type",
+        "Authorization",
+        "X-Frame-Options",
+        "access-control-allow-origin",
+      ],
+    },
+  },
   "strapi::errors",
   {
     name: "strapi::security",
