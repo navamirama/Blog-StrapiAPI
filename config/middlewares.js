@@ -1,5 +1,9 @@
+// ~/strapi-aws-s3/backend/config/middlewares.js
+
 module.exports = [
   "strapi::errors",
+  /* Replace 'strapi::security', with this snippet */
+  /* Beginning of snippet */
   {
     name: "strapi::security",
     config: {
@@ -12,20 +16,21 @@ module.exports = [
             "data:",
             "blob:",
             "dl.airtable.com",
-            "res.cloudinary.com",
+            "strapi-blog-nr.s3.yourRegion.amazonaws.com",
           ],
           "media-src": [
             "'self'",
             "data:",
             "blob:",
             "dl.airtable.com",
-            "res.cloudinary.com",
+            "strapi-blog-nr.s3.yourRegion.amazonaws.com",
           ],
           upgradeInsecureRequests: null,
         },
       },
     },
   },
+  /* End of snippet */
   "strapi::cors",
   "strapi::poweredBy",
   "strapi::logger",
